@@ -31,6 +31,7 @@ $resultado = $conexion->query($sql);
 
     <div class="nav-actions">
         <a href="nuevo_cliente.php" class="btn btn-accent"><i class="fa-solid fa-user-plus"></i> Añadir Nuevo Cliente</a>
+        <a href="buscar_cliente.php" class="btn btn-accent" style="background-color: #3498db;"><i class="fa-solid fa-magnifying-glass"></i> Buscar Cliente</a>
         <a href="index.php" class="btn btn-primary"><i class="fa-solid fa-house"></i> Volver al Inicio</a>
         <a href="modelos_disponibles.php" class="btn btn-warning"><i class="fa-solid fa-car"></i> Ver Catálogo</a>
     </div>
